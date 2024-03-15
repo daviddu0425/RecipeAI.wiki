@@ -8,6 +8,11 @@
 
 ## How to Use
 
+### Login
+![](https://github.com/daduuu/CS130/blob/main/wiki_images/s1.png)
+
+Here is the first page you will see, the login page. Please log in or sign up.
+
 
 
 
