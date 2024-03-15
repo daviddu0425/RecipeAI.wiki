@@ -5,6 +5,11 @@
 
 ## How to Deploy
 
+### Frontend
+1. Go to the frontend folder
+2. Run `npm install`
+3. Run `npm build`
+4. Upload the build folder to the s3 bucket https://s3.console.aws.amazon.com/s3/buckets/cs130-app-frontend?region=us-west-1&bucketType=general&tab=objects
 
 ## How to Use
 
