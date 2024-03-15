@@ -63,7 +63,6 @@ Notice it does not delete right aways just in case you change your mind! If you 
 We can also search for users. For example, we search for the user ztest.
 
 ![](https://github.com/daduuu/CS130/blob/main/wiki_images/s12.png)
-
 We can then click on them and look at their recipes.
 
 ![](https://github.com/daduuu/CS130/blob/main/wiki_images/s13.png)
