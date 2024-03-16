@@ -20,7 +20,7 @@
 Alternatively, the backend is still being hosted at the following link
 https://snap-backend.fly.dev/api/
 
-Individual endpoints can be accessed via running the frontend pointing the base_url to the fly.io link above
+Individual endpoints can be accessed via running the frontend pointing the base_url to the fly.io link above. Depending on when this is read, the fly.io deployment above may/may not be working anymore since servers are being funded out of pocket as of now.
 
 Below is a walk through of how the app works and how it can be useful for our target audience. 
 
@@ -35,10 +35,10 @@ Here is the first page you will see, the login page. Please log in or sign up.
 
 ![](https://github.com/daduuu/CS130/blob/main/wiki_images/s2.png)
 
-Once you have logged in you are taken to the upload image section. From here you can view your profile or upload a recipe.
+Once you have logged in you are taken to the upload image section. From here you can view your profile or upload an image to generate a recipe of a food that you really want to know how to make.
  
  
-To upload a recipe, click the upload image box or drag and drop your food picture into the box.
+To upload an image, simply press the gray button to navigate through your directories to find a food image you want to find the recipe of. 
 ![](https://github.com/daduuu/CS130/blob/main/wiki_images/s4.png)
 
 After clicking the generate recipe button your recipe will be generated. 
