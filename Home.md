@@ -11,6 +11,19 @@
 3. Run `npm build`
 4. Upload the build folder to the s3 bucket https://s3.console.aws.amazon.com/s3/buckets/cs130-app-frontend?region=us-west-1&bucketType=general&tab=objects
 
+### Backend
+1. Go to the backend folder
+2. Run `pip install -r requirements.txt`
+3. Need a .env file with the following keys- `MONGO_URI, OPEN_API_KEY, AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY`
+4. python run.py
+
+Alternatively, the backend is still being hosted at the following link
+https://snap-backend.fly.dev/api/
+
+Individual endpoints can be accessed via running the frontend pointing the base_url to the fly.io link above
+
+Below is a walk through of how the app works and how it can be useful for our target audience. 
+
 ## How to Use
 
 ### Login
